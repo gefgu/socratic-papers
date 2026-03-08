@@ -1,0 +1,1 @@
+/home/gustavo/Documents/repos/ai_configs/AGENTS.MD
